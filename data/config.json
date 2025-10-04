@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "Sample Code Collection",
+    "version": "1.0.0",
+    "description": "A comprehensive collection of sample code demonstrating various programming concepts",
+    "author": "Sample Code Team",
+    "license": "MIT"
+  },
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "sample_db",
+    "username": "sample_user",
+    "password": "sample_password",
+    "ssl": true,
+    "pool": {
+      "min": 2,
+      "max": 10,
+      "idle": 30000
+    }
+  },
+  "api": {
+    "baseUrl": "https://api.example.com",
+    "version": "v1",
+    "timeout": 30000,
+    "retries": 3,
+    "endpoints": {
+      "users": "/users",
+      "posts": "/posts",
+      "comments": "/comments"
+    }
+  },
+  "features": {
+    "authentication": true,
+    "caching": true,
+    "logging": true,
+    "monitoring": true,
+    "rateLimiting": {
+      "enabled": true,
+      "requestsPerMinute": 100
+    }
+  },
+  "logging": {
+    "level": "info",
+    "format": "json",
+    "outputs": ["console", "file"],
+    "file": {
+      "path": "logs/app.log",
+      "maxSize": "10MB",
+      "maxFiles": 5
+    }
+  },
+  "cache": {
+    "type": "redis",
+    "host": "localhost",
+    "port": 6379,
+    "ttl": 3600,
+    "prefix": "sample:"
+  },
+  "security": {
+    "jwt": {
+      "secret": "your-secret-key-here",
+      "expiresIn": "24h"
+    },
+    "cors": {
+      "origin": ["http://localhost:3000", "https://example.com"],
+      "credentials": true
+    },
+    "rateLimit": {
+      "windowMs": 900000,
+      "max": 100
+    }
+  }
+}
+

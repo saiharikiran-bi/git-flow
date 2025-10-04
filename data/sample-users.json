@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "username": "alicej",
+    "phone": "+1-555-0101",
+    "website": "alicej.dev",
+    "address": {
+      "street": "123 Main St",
+      "suite": "Apt 4B",
+      "city": "New York",
+      "zipcode": "10001",
+      "geo": {
+        "lat": "40.7128",
+        "lng": "-74.0060"
+      }
+    },
+    "company": {
+      "name": "Tech Solutions Inc",
+      "catchPhrase": "Innovating the future",
+      "bs": "harness real-time e-markets"
+    },
+    "createdAt": "2024-01-15T10:30:00Z",
+    "isActive": true,
+    "role": "developer"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob.smith@example.com",
+    "username": "bobsmith",
+    "phone": "+1-555-0102",
+    "website": "bobsmith.com",
+    "address": {
+      "street": "456 Oak Ave",
+      "suite": "Suite 200",
+      "city": "Los Angeles",
+      "zipcode": "90210",
+      "geo": {
+        "lat": "34.0522",
+        "lng": "-118.2437"
+      }
+    },
+    "company": {
+      "name": "Creative Agency",
+      "catchPhrase": "Designing tomorrow",
+      "bs": "revolutionize user experiences"
+    },
+    "createdAt": "2024-01-20T14:15:00Z",
+    "isActive": true,
+    "role": "designer"
+  },
+  {
+    "id": 3,
+    "name": "Carol Davis",
+    "email": "carol.davis@example.com",
+    "username": "carold",
+    "phone": "+1-555-0103",
+    "website": "caroldavis.net",
+    "address": {
+      "street": "789 Pine St",
+      "suite": "Unit 5",
+      "city": "Chicago",
+      "zipcode": "60601",
+      "geo": {
+        "lat": "41.8781",
+        "lng": "-87.6298"
+      }
+    },
+    "company": {
+      "name": "Data Analytics Corp",
+      "catchPhrase": "Data-driven decisions",
+      "bs": "leverage big data insights"
+    },
+    "createdAt": "2024-02-01T09:45:00Z",
+    "isActive": true,
+    "role": "analyst"
+  },
+  {
+    "id": 4,
+    "name": "David Wilson",
+    "email": "david.wilson@example.com",
+    "username": "davidw",
+    "phone": "+1-555-0104",
+    "website": "davidwilson.io",
+    "address": {
+      "street": "321 Elm St",
+      "suite": "Floor 3",
+      "city": "Seattle",
+      "zipcode": "98101",
+      "geo": {
+        "lat": "47.6062",
+        "lng": "-122.3321"
+      }
+    },
+    "company": {
+      "name": "Cloud Services Ltd",
+      "catchPhrase": "Scaling the cloud",
+      "bs": "empower cloud-native solutions"
+    },
+    "createdAt": "2024-02-10T16:20:00Z",
+    "isActive": false,
+    "role": "architect"
+  },
+  {
+    "id": 5,
+    "name": "Eve Brown",
+    "email": "eve.brown@example.com",
+    "username": "eveb",
+    "phone": "+1-555-0105",
+    "website": "evebrown.co",
+    "address": {
+      "street": "654 Maple Dr",
+      "suite": "Apt 12",
+      "city": "Austin",
+      "zipcode": "73301",
+      "geo": {
+        "lat": "30.2672",
+        "lng": "-97.7431"
+      }
+    },
+    "company": {
+      "name": "Startup Ventures",
+      "catchPhrase": "Building the future",
+      "bs": "disrupt traditional markets"
+    },
+    "createdAt": "2024-02-15T11:30:00Z",
+    "isActive": true,
+    "role": "founder"
+  }
+]
+

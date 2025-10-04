@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Code Collection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Sample Code Collection</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#todo">Todo App</a></li>
+                <li><a href="#calculator">Calculator</a></li>
+                <li><a href="#api">API Demo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section">
+            <h2>Welcome to the Sample Code Collection</h2>
+            <p>This project contains various sample code examples demonstrating different programming concepts and technologies.</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Python Examples</h3>
+                    <p>Calculator and data processing modules with classes, error handling, and file I/O.</p>
+                    <ul>
+                        <li>Object-oriented programming</li>
+                        <li>Type hints and dataclasses</li>
+                        <li>File I/O and data manipulation</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h3>JavaScript/TypeScript</h3>
+                    <p>Modern web development examples with ES6+ features and TypeScript.</p>
+                    <ul>
+                        <li>DOM manipulation</li>
+                        <li>Local storage</li>
+                        <li>Async/await patterns</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Interactive Demos</h3>
+                    <p>Working examples you can try right in your browser.</p>
+                    <ul>
+                        <li>Todo application</li>
+                        <li>Calculator interface</li>
+                        <li>API client examples</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="todo" class="section">
+            <h2>Todo Application</h2>
+            <div class="todo-container">
+                <form id="todo-form" class="todo-form">
+                    <input 
+                        type="text" 
+                        id="todo-input" 
+                        placeholder="Add a new todo..."
+                        required
+                    >
+                    <button type="submit">Add Todo</button>
+                </form>
+                
+                <div id="todo-list" class="todo-list"></div>
+                
+                <div id="stats" class="todo-stats"></div>
+                
+                <button id="clear-completed" class="clear-btn">Clear Completed</button>
+            </div>
+        </section>
+
+        <section id="calculator" class="section">
+            <h2>Calculator Demo</h2>
+            <div class="calculator-container">
+                <div class="calculator-display">
+                    <input type="text" id="calc-display" readonly value="0">
+                </div>
+                <div class="calculator-buttons">
+                    <button class="calc-btn clear" onclick="clearCalculator()">C</button>
+                    <button class="calc-btn operator" onclick="setOperator('/')">/</button>
+                    <button class="calc-btn operator" onclick="setOperator('*')">×</button>
+                    <button class="calc-btn operator" onclick="setOperator('-')">-</button>
+                    
+                    <button class="calc-btn number" onclick="appendNumber('7')">7</button>
+                    <button class="calc-btn number" onclick="appendNumber('8')">8</button>
+                    <button class="calc-btn number" onclick="appendNumber('9')">9</button>
+                    <button class="calc-btn operator" onclick="setOperator('+')" rowspan="2">+</button>
+                    
+                    <button class="calc-btn number" onclick="appendNumber('4')">4</button>
+                    <button class="calc-btn number" onclick="appendNumber('5')">5</button>
+                    <button class="calc-btn number" onclick="appendNumber('6')">6</button>
+                    
+                    <button class="calc-btn number" onclick="appendNumber('1')">1</button>
+                    <button class="calc-btn number" onclick="appendNumber('2')">2</button>
+                    <button class="calc-btn number" onclick="appendNumber('3')">3</button>
+                    <button class="calc-btn equals" onclick="calculate()" rowspan="2">=</button>
+                    
+                    <button class="calc-btn number zero" onclick="appendNumber('0')">0</button>
+                    <button class="calc-btn number" onclick="appendNumber('.')">.</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="api" class="section">
+            <h2>API Client Demo</h2>
+            <div class="api-container">
+                <button onclick="fetchUsers()" class="api-btn">Fetch Users</button>
+                <button onclick="createUser()" class="api-btn">Create User</button>
+                <div id="api-output" class="api-output"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Sample Code Collection. Built with modern web technologies.</p>
+    </footer>
+
+    <script src="../javascript/todo-app.js"></script>
+    <script src="calculator.js"></script>
+    <script src="api-demo.js"></script>
+</body>
+</html>
+
