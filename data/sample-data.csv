@@ -1,0 +1,17 @@
+id,name,age,email,city,country,salary,department,hire_date,is_manager
+1,Alice Johnson,28,alice.johnson@example.com,New York,USA,75000,Engineering,2023-01-15,false
+2,Bob Smith,35,bob.smith@example.com,Los Angeles,USA,82000,Marketing,2022-06-20,true
+3,Carol Davis,22,carol.davis@example.com,Chicago,USA,45000,Sales,2023-03-10,false
+4,David Wilson,41,david.wilson@example.com,Seattle,USA,95000,Engineering,2021-11-05,true
+5,Eve Brown,29,eve.brown@example.com,Austin,USA,68000,Design,2023-02-28,false
+6,Frank Miller,33,frank.miller@example.com,Denver,USA,71000,Engineering,2022-09-12,false
+7,Grace Lee,26,grace.lee@example.com,San Francisco,USA,78000,Product,2023-01-08,false
+8,Henry Taylor,38,henry.taylor@example.com,Boston,USA,88000,Marketing,2022-04-15,true
+9,Iris Garcia,24,iris.garcia@example.com,Miami,USA,52000,Sales,2023-05-22,false
+10,Jack Anderson,31,jack.anderson@example.com,Portland,USA,76000,Engineering,2022-12-03,false
+11,Karen White,27,karen.white@example.com,Atlanta,USA,69000,Design,2023-04-18,false
+12,Liam Martinez,36,liam.martinez@example.com,Phoenix,USA,81000,Product,2022-08-30,true
+13,Maya Patel,25,maya.patel@example.com,Dallas,USA,58000,Sales,2023-06-14,false
+14,Noah Thompson,30,noah.thompson@example.com,Detroit,USA,72000,Engineering,2022-10-25,false
+15,Olivia Davis,34,olivia.davis@example.com,Minneapolis,USA,85000,Marketing,2022-03-07,true
+
